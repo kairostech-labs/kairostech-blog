@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Election cycle"
-date: 2026-06-27
+date: 2026-09-11
 categories:
   - markets
   - cycles
